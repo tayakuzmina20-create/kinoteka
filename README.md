@@ -23,7 +23,7 @@
 
 1. Клонуйте репозиторій:
    ```bash
-   git clone <посилання-на-ваш-репозиторій>
+   git clone <https://github.com/tayakuzmina20-create/kinoteka/tree/main>
    cd kinoteka
    ```
 
