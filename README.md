@@ -1,16 +1,46 @@
-# React + Vite
+# Кінотека (TMDB Movie Catalog)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Вебзастосунок для пошуку фільмів, перегляду детальної інформації про стрічки й акторів, а також ведення власних списків перегляду («Хочу переглянути» та «Переглянуто» з особистими оцінками та рецензіями).
 
-Currently, two official plugins are available:
+**Демо проєкту:** [https://kinoteka-5fcm.vercel.app]
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Основний функціонал
+- Перегляд популярних фільмів із пагінацією.
+- Пошук фільмів за назвою, а також фільтрація за жанром і роком випуску.
+- Сторінка деталей фільму: постер, опис, дата релізу, тривалість, рейтинг TMDB та акторський склад.
+- Сторінка актора з біографією та фільмографією.
+- Особисті списки **«Хочу переглянути»** та **«Переглянуто»** зі збереженням у `localStorage`.
+- Контрольована форма додавання особистої оцінки (1–10) та рецензії з валідацією полів.
 
-## React Compiler
+## Використані технології
+- **React 18** (функціональні компоненти, хуки `useState`, `useEffect`)
+- **React Router DOM** (маршрутизація між сторінками)
+- **Vite** (збірка проєкту)
+- **CSS3** (адаптивна сітка Grid/Flexbox без сторонніх UI-бібліотек)
+- **TMDB API** (джерело даних про фільми та акторів)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Локальний запуск проєкту
 
-## Expanding the Oxlint configuration
+1. Клонуйте репозиторій:
+   ```bash
+   git clone <посилання-на-ваш-репозиторій>
+   cd kinoteka
+   ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+2. Встановіть залежності:
+   ```bash
+   npm install
+   ```
+
+3. Створіть файл `.env` у корені проєкту на основі `.env.example` та додайте свій API-ключ [TMDB](https://themoviedb.org):
+   ```env
+   VITE_TMDB_API_KEY=ваш_ключ_api
+   ```
+
+4. Запустіть проєкт у режимі розробки:
+   ```bash
+   npm run dev
+   ```
+
+## Джерело даних
+Усі дані про фільми, рейтинги та акторів отримано за допомогою [TMDB API](https://themoviedb.org). Цей продукт використовує TMDB API, але не схвалений і не сертифікований TMDB.
